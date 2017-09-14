@@ -1,1 +1,1 @@
-XOR![](C:\Users\zz860\Desktop)
+XOR![](https://drive.google.com/file/d/0BxxDKuM82ojnQ18yNlVKYTdyekU/view)
