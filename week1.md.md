@@ -1,3 +1,7 @@
+手寫筆記:
+
+
+
 XOR
 全用Not和Nand的解法:
 * //Put your code here:
