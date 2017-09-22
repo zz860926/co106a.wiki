@@ -1,5 +1,5 @@
 手寫筆記:
-
+![](https://zz860926.github.io/co106a/DSC_0260.JPG)
 
 
 XOR
