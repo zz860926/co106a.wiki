@@ -1,12 +1,15 @@
 手寫筆記:
 Mux錯誤版:
-![](https://zz860926.github.io/co106a/DSC_0260.JPG =100x100)
+
+![](https://zz860926.github.io/co106a/DSC_0260.JPG )
 
 Mux正確版:
-![](https://zz860926.github.io/co106a/DSC_0261.JPG =100x100)
+
+![](https://zz860926.github.io/co106a/DSC_0261.JPG )
 
 DMux:
-![](https://zz860926.github.io/co106a/DSC_0262.JPG =100x100)
+
+![](https://zz860926.github.io/co106a/DSC_0262.JPG )
 
 
 
